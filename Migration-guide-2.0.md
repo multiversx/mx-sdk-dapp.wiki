@@ -38,5 +38,5 @@ import { denominate } from '@elrondnetwork/dapp-core/utils'
 We're working on removing the dist from the imports, so these could be cleaner. 
 This style of imports allows us to apply a tree-shaking strategy and reduces the bundle size of your app dramatically, as you're no longer importing dead code.
 
-A full list of exports can be found in the README
+A full list of exports can be found in the [README](https://github.com/ElrondNetwork/dapp-core)
 
