@@ -4,7 +4,7 @@ Dapp-code 2.0 underwent a lot of changes to its build process, how the files are
 
 This was the result of a great effort to dramatically reduce the library's size and footprint in an app (3x lighter, from 1MB to ~300KB), remove the style pollution caused by bootstrap and radically improve the build time.
 
-This is what this changes comes with:
+Version 2.0 comes with the following changes:
 
 ### Complete removal of bootstrap from the library
 This means no more style pollution, having to match the bootstrap version and variable override.
