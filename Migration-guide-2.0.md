@@ -21,7 +21,7 @@ This requires that all imports from dapp-core have to be changed to import from 
 
 If, until now, you could do 
 
-```import {DappUI, DappProvider, useGetAccountInfo, denominate} from '@elrondnetwork/dapp-core'```
+```import {DappUI, DappProvider, useGetAccountInfo, formatAmount} from '@elrondnetwork/dapp-core'```
 
 Now you have to import these from their specific folders:
 
