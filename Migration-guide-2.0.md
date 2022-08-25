@@ -47,6 +47,7 @@ All constants were renamed with CAPS.
 * `gasPriceModifier: string` changed to `GAS_PRICE_MODIFIER: number`
 * `gasPerDataByte: string` changed to `GAS_PER_DATA_BYTE: number`
 * `gasLimit: string` changed to `GAS_LIMIT: number`
+* `fallbackNetworkConfigurations` have changed propreties `egldDenomination` to `decimals` and `decimals` to `digits`
 
 List of important constants renamed:
 
@@ -60,6 +61,7 @@ List of important constants renamed:
 |dappInitRoute|DAPP_INIT_ROUTE|
 |denomination|DECIMALS|
 |decimals|DIGITS|
+|DEFAULT_MIN_GAS_LIMIT|GAS_LIMIT|
 
 ### Files renaming
 Files containing type definitions were suffixed with `.types`.
