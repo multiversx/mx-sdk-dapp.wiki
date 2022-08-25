@@ -40,3 +40,24 @@ This style of imports allows us to apply a tree-shaking strategy and reduces the
 
 A full list of exports can be found in the [README](https://github.com/ElrondNetwork/dapp-core)
 
+### Constants renaming
+All constants were renamed with CAPS:
+|Before   |After   |
+|---|---|
+|gasPriceModifier|GAS_PRICE_MODIFIER|
+|aaa|bbb|
+|aaa|bbb|
+|aaa|bbb|
+|aaa|bbb|
+|aaa|bbb|
+|aaa|bbb|
+* gasPerDataByte -> GAS_PER_DATA_BYTE
+* gasLimit -> GAS_LIMIT
+* gasPrice -> GAS_PRICE
+* version -> VERSION
+* denomination -> DECIMALS
+* decimals -> DIGITS
+* dappInitRoute -> DAPP_INIT_ROUTE
+
+
+
