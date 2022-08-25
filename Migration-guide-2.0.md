@@ -41,23 +41,60 @@ This style of imports allows us to apply a tree-shaking strategy and reduces the
 A full list of exports can be found in the [README](https://github.com/ElrondNetwork/dapp-core)
 
 ### Constants renaming
-All constants were renamed with CAPS:
+All constants were renamed with CAPS.
+* `denomination` was changed to `DECIMALS`
+* `decimals` was changed to `DIGITS`
+* `gasPriceModifier: string` changed to `GAS_PRICE_MODIFIER: number`
+* `gasPerDataByte: string` changed to `GAS_PER_DATA_BYTE: number`
+* `gasLimit: string` changed to `GAS_LIMIT: number`
+
+List of important constants renamed:
+
 |Before   |After   |
 |---|---|
 |gasPriceModifier|GAS_PRICE_MODIFIER|
-|aaa|bbb|
-|aaa|bbb|
-|aaa|bbb|
-|aaa|bbb|
-|aaa|bbb|
-|aaa|bbb|
-* gasPerDataByte -> GAS_PER_DATA_BYTE
-* gasLimit -> GAS_LIMIT
-* gasPrice -> GAS_PRICE
-* version -> VERSION
-* denomination -> DECIMALS
-* decimals -> DIGITS
-* dappInitRoute -> DAPP_INIT_ROUTE
+|gasPerDataByte|GAS_PER_DATA_BYTE|
+|gasLimit|GAS_LIMIT|
+|gasPrice|GAS_PRICE|
+|version|VERSION|
+|dappInitRoute|DAPP_INIT_ROUTE|
+|denomination|DECIMALS|
+|decimals|DIGITS|
 
+### Files renaming
+Files containing type definitions were suffixed with `.types`.
+Scss files prepended with `Styles` and changed to pascalCase. Example: `transactions-table.scss` renamed to `transactionsTableStyles.scss`
 
+List of important files renamed:
+
+|Before   |After   |
+|---|---|
+|dapp-provider.ts|dappProvider.types.ts|
+|sign-transactions-modals.ts|signTransactionsModals.types.ts|
+
+### Types and component names renaming
+The shorthand keyword _Tx_ was replaced by _Transaction_. 
+
+List of important types and constants renamed:
+
+|Before   |After   |
+|---|---|
+|TxDataTokenType|TransactionDataTokenType|
+|MultiSignTxType|MultiSignTransactionType|
+|TxStatusToast|TransactionStatusToast|
+|TxStatusToastProps|TransactionStatusToastType|
+|TxDetailsProps|TransactionDetailsType|
+|TxDetails|TransactionDetails|
+|UITransactionType|ServerTransactionType|
+|TransactionDirection|TransactionDirectionEnum|
+|TransactionToast/types.ts|TransactionToast/transactionToast.types.ts|
+|WithClassname|WithClassnameType|
+|TxActionCategoryEnum|TransactionActionCategoryEnum|
+|TxActionsEnum|TransactionActionsEnum|
+|PendingTxType|PendingTransactionType|
+|TxDataTokenType|TransactionDataTokenType|
+|TxsDataTokensType|TransactionsDataTokensType|
+|MultiEsdtTxType|MultiEsdtTransactionType|
+|TxDataTokenType|TransactionDataTokenType|
+|TxsDataTokensType|TransactionsDataTokensType|
 
