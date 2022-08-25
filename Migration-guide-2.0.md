@@ -64,7 +64,7 @@ List of important constants renamed:
 ### Files renaming
 Files containing type definitions were suffixed with `.types`.
 
-Scss files prepended with `Styles` and changed to pascalCase. Example: `transactions-table.scss` renamed to `transactionsTableStyles.scss`
+Scss files appended with `Styles` and changed to pascalCase. Example: `transactions-table.scss` renamed to `transactionsTableStyles.scss`
 
 List of important files renamed:
 
