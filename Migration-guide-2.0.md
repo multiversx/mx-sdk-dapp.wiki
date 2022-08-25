@@ -32,7 +32,7 @@ import {
 
 import { DappProvider } from '@elrondnetwork/dapp-core/wrappers'
 import { useGetAccountInfo } from '@elrondnetwork/dapp-core/hooks'
-import { denominate } from '@elrondnetwork/dapp-core/utils'
+import { formatAmount } from '@elrondnetwork/dapp-core/utils'
 ```
 
 We're working on removing the dist from the imports, so these could be cleaner. 
@@ -63,6 +63,7 @@ List of important constants renamed:
 
 ### Files renaming
 Files containing type definitions were suffixed with `.types`.
+
 Scss files prepended with `Styles` and changed to pascalCase. Example: `transactions-table.scss` renamed to `transactionsTableStyles.scss`
 
 List of important files renamed:
@@ -97,4 +98,19 @@ List of important types and constants renamed:
 |MultiEsdtTxType|MultiEsdtTransactionType|
 |TxDataTokenType|TransactionDataTokenType|
 |TxsDataTokensType|TransactionsDataTokensType|
+
+### Deprecation of denominate and nominate helpers
+The main helpers for working with balances were replaced by two new functions having _almost_<sup>[1]</sup> the same signature.
+
+|Before   |After   |
+|---|---|
+|`denominate()`|`formatAmount()`|
+|`nominate()`|`parseAmount()`|
+|`<Denominate />`|`<FormatAmount />`|
+
+While they will still be available for usage, a console warning will appear indicating to their new alias.
+
+***
+
+[1] A slight change in parameters of `formatAmount()` is the replacement of `denominate` prop with `decimals`, and `decimals` prop with `digits`.
 
