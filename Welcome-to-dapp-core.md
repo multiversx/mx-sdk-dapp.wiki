@@ -44,7 +44,7 @@
 
 15. `Push` development into `origin/development`
 
-16. After PR gets approved, merge it with `Create Merge Commit`
+16. After PR gets approved, `merge` it with `Create Merge Commit`
 
 17. `Pull` master locally and run `yarn test` and `yarn build` commands
 
