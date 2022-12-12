@@ -18,3 +18,7 @@
 
 6. Submit your PR
 
+7. Once the PR is approved, merge with `Squash & Merge` leaving only the main comment
+
+8. Feature branch will be automatically deleted by GitHub
+
