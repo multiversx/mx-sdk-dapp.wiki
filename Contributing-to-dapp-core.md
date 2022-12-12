@@ -1,20 +1,20 @@
-Welcome to the dapp-core wiki!
+# Welcome to the dapp-core wiki!
 
-To open a PR in dapp-core follow these steps:
+## To open a PR in dapp-core follow these steps:
 
-1. Create a new branch with your initials followed by the issue resolved 
+### 1. Create a new branch with your initials followed by the issue resolved 
 
-Example: John Smith resolves toast display issues, so the branch will be named: `js-toast-display`
+   Example: John Smith resolves toast display issues, so the branch will be named: `js-toast-display`
 
-2. Push as many commits as needed on this branch 
+### 2. Push as many commits as needed on this branch 
 
-Note: Each commit starts with a Capital letter and describes what it resolved at present tense ([Reference](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project))
+   Note: Each commit starts with a Capital letter and describes what it resolved at present tense ([Reference](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project))
 
-3. Run `yarn test` and `yarn build` commands when everything is ready
+### 3. Run `yarn test` and `yarn build` commands when everything is ready
 
-3. Open a PR from your branch to development
+### 3. Open a PR from your branch to development
 
-4. Copy the PR number and add a short description in the `CHANGELOG.md` under _Unreleased_ section
+### 4. Copy the PR number and add a short description in the `CHANGELOG.md` under _Unreleased_ section
 
-5. Submit your PR
+### 5. Submit your PR
 
