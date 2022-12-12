@@ -1,4 +1,4 @@
-# Welcome to the dapp-core wiki!
+# Welcome to the project wiki!
 
 ### Contributing:
 
