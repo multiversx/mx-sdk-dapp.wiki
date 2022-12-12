@@ -16,5 +16,5 @@
 
 5. Copy the PR number and add a short description in the `CHANGELOG.md` under _Unreleased_ section
 
-### ### ### 5. Submit your PR
+6. Submit your PR
 
