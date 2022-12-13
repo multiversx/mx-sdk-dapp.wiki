@@ -14,7 +14,7 @@
 
 4. Open a PR from your branch to development
 
-5. Copy the PR number and add a short description in the `CHANGELOG.md` under _Unreleased_ section
+5. Copy the PR number and add a [short description](https://keepachangelog.com/en/1.0.0/) in the `CHANGELOG.md` under _Unreleased_ section
 
 6. Submit your PR
 
