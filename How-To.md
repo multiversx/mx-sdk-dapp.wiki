@@ -27,7 +27,7 @@ and
 3. In **dapp-core** run:
 `yarn build`
 and
-`yarn build`
+`yarn start`
 and
 `cd dist`
 
