@@ -15,3 +15,24 @@ and
 
 5. In **my-dapp** run:
 `npm run start`
+
+
+### YALC alternative:
+
+1. Clone `dapp-core` repository
+
+2. In **dapp-core** run:
+`yarn install`
+
+3. In **dapp-core** run:
+`yarn build`
+and
+`yarn build`
+and
+`cd dist`
+
+5. In **my-dapp** (your project) run:
+`yalc link @elrondnetwork/dapp-core`
+
+6. After every change in dapp core run:
+`yalc publish --push`
