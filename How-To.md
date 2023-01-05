@@ -17,6 +17,7 @@ and
 `npm run start`
 
 
+
 ### YALC alternative:
 **Prerequisite:**  npm i -g yalc
 
@@ -37,3 +38,6 @@ and
 
 6. After every change in dapp core run (while in 'dist' folder):
 `yalc publish --push`
+
+**To remove yalc dependecies** from you project, in **my-dapp** run:
+`yalc remove --all`
