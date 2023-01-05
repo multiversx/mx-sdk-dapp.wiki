@@ -34,5 +34,5 @@ and
 5. In **my-dapp** (your project) run:
 `yalc link @elrondnetwork/dapp-core`
 
-6. After every change in dapp core run:
+6. After every change in dapp core run (while in 'dist' folder):
 `yalc publish --push`
