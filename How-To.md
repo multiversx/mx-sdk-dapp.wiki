@@ -18,7 +18,7 @@ and
 
 
 ### YALC alternative:
-Prerequisite:  npm i -g yalc
+**Prerequisite:**  npm i -g yalc
 
 1. Clone `dapp-core` repository
 
