@@ -7,6 +7,7 @@
 
 3. In **dapp-core** run:
 `npm run build`
+and
 `npm run start`
 
 4. In **my-dapp** run:
