@@ -5,7 +5,7 @@
 2. In **dapp-core** run:
 `npm link ../my-dapp/node_modules/react ../my-dapp/node_modules/axios`
 
-3. In **dapp-core **run:
+3. In **dapp-core** run:
 `npm run build`
 `npm run start`
 
