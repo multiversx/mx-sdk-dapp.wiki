@@ -1,0 +1,16 @@
+### Create npm link:
+
+1. Clone `dapp-core` in the same folder as your project (`my-dapp`)
+
+2. In **dapp-core** run:
+`npm link ../my-dapp/node_modules/react ../my-dapp/node_modules/axios`
+
+3. In **dapp-core **run:
+`npm run build`
+`npm run start`
+
+4. In **my-dapp** run:
+`npm link ../dapp-core/dist`
+
+5. In **my-dapp** run:
+`npm run start`
