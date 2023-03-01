@@ -44,9 +44,5 @@
 
 15. `Push` development into `origin/development`
 
-16. After PR gets approved, `merge` it with `Create Merge Commit`
-
-17. `Pull` main locally and run `yarn test` and `yarn build` commands
-
-18. Run `npm run publish-package`
+16. After PR gets approved, a new version will be published
 
