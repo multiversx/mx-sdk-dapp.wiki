@@ -27,7 +27,7 @@
 
 9. Synchronise development with `git pull` locally
 
-10. Synchronise and `merge master` into `development` locally
+10. Synchronise and `merge main` into `development` locally
 
 11. `Push` development into `origin/development`
 
@@ -46,7 +46,7 @@
 
 16. After PR gets approved, `merge` it with `Create Merge Commit`
 
-17. `Pull` master locally and run `yarn test` and `yarn build` commands
+17. `Pull` main locally and run `yarn test` and `yarn build` commands
 
 18. Run `npm run publish-package`
 
