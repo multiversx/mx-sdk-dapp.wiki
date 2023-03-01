@@ -31,7 +31,7 @@
 
 11. `Push` development into `origin/development`
 
-11. Create a new PR from `development` to `master` 
+11. Create a new PR from `development` to `main` 
 
 12. Update CHANGELOG.md by creating a new version entry, containing all rows under _Unreleased_ section. Make sure to:
 * update version
